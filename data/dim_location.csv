@@ -1,0 +1,4 @@
+location_id,location_name,city,slips,service_bays,labor_rate,parts_markup,monthly_slip_rate,opened_date
+NOR,Willoughby Bay Yard,Norfolk,120,6,145.0,0.62,520.0,2009-04-01
+HAM,Sunset Creek Yard,Hampton,80,4,140.0,0.6,430.0,2014-03-15
+VB,Lynnhaven Yard,Virginia Beach,150,7,150.0,0.18,610.0,2017-05-01

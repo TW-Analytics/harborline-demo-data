@@ -1,0 +1,18 @@
+technician_id,technician_name,location_id,role,hourly_cost,hire_date
+T01,Marcus Bell,NOR,Lead Technician,41.0,2014-09-28
+T02,Dana Whitfield,NOR,Marine Technician,30.0,2022-01-07
+T03,Luis Ortega,NOR,Senior Technician,37.0,2013-08-01
+T04,Kevin Tran,NOR,Apprentice,21.0,2016-03-29
+T05,Rachel Moore,NOR,Apprentice,19.0,2012-03-23
+T06,Andre Simmons,NOR,Marine Technician,29.0,2012-08-07
+T07,Tom Kowalski,HAM,Lead Technician,44.0,2014-02-13
+T08,Jasmine Reed,HAM,Senior Technician,37.0,2012-02-26
+T09,Eli Navarro,HAM,Senior Technician,36.0,2020-03-19
+T10,Brian Foster,HAM,Senior Technician,34.0,2023-05-04
+T11,Chris Delgado,VB,Lead Technician,44.0,2012-03-31
+T12,Monica Hayes,VB,Apprentice,20.0,2020-07-25
+T13,Sam Pritchard,VB,Marine Technician,29.0,2023-08-10
+T14,Owen Gallagher,VB,Marine Technician,29.0,2022-02-04
+T15,Tyler Brooks,VB,Marine Technician,31.0,2019-11-13
+T16,Nina Patel,VB,Marine Technician,32.0,2024-06-19
+T17,Jake Holloway,VB,Marine Technician,32.0,2018-01-28

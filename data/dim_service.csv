@@ -1,0 +1,13 @@
+service_id,service_name,service_category,std_labor_hours,std_parts_cost
+S01,Spring commissioning,Commissioning,4.0,180
+S02,Haul-out & bottom paint,Hull & Paint,6.0,650
+S03,Engine service,Engine,3.0,220
+S04,Engine repair,Engine,8.0,900
+S05,Outdrive & lower unit,Drive Systems,5.0,450
+S06,Electrical & electronics,Electrical,4.0,380
+S07,Fiberglass & gelcoat repair,Hull & Paint,7.0,300
+S08,Detailing,Cosmetic,3.0,60
+S09,Winterization,Winterization,3.0,140
+S10,Shrink wrap,Winterization,1.5,120
+S11,Canvas & upholstery,Cosmetic,4.0,350
+S12,Pre-purchase inspection,Inspection,2.5,0

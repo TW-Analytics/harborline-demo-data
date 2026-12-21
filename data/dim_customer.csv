@@ -1,7 +1,7 @@
 customer_id,location_id,customer_name,vessel_name,customer_type,boat_type,boat_length_ft,care_plan_member,acquisition_channel,acquired_date,last_visit_date
 C00001,VB,Sarah Young,Gull Runner,Charter,Sportfish,41,True,Google search,2014-01-01,2026-11-03
 C00002,HAM,Anthony Moore,Reel Escape,Recreational,Bowrider,26,True,Marina walk-in,2014-01-07,2026-07-14
-C00003,VB,Paul Green,Marsh Escape,Recreational,Cruiser,19,True,Marina walk-in,2014-01-10,2026-09-14
+C00003,VB,Paul Green,Marsh Escape,Recreational,Cruiser,19,True,Marina walk-in,2014-01-10,2026-12-15
 C00004,VB,William Phillips,Knot Dancer,Commercial fishing,Sportfish,40,False,Marina walk-in,2014-02-18,2026-07-30
 C00005,HAM,Daniel Davis,Marsh Dancer,Charter,Sportfish,48,False,Referral,2014-03-16,
 C00006,NOR,Megan Baker,Blue Spirit,Recreational,Sailboat,33,True,Boat show,2014-03-30,2026-11-20
@@ -14,7 +14,7 @@ C00012,HAM,William Clark,Bay Daze,Recreational,Center console,19,True,Google sea
 C00013,VB,Richard Moore,Marsh Spirit,Commercial fishing,Sportfish,36,True,Referral,2014-07-02,2026-11-03
 C00014,VB,Ashley Johnson,Second Spirit,Recreational,Center console,20,False,Facebook,2014-07-08,2026-01-15
 C00015,HAM,Barbara Turner,Wind Daze,Recreational,Center console,27,True,Marina walk-in,2014-07-18,2026-11-03
-C00016,HAM,Anthony Hall,Knot Dancer,Recreational,Pontoon,16,True,Google search,2014-07-21,2026-10-22
+C00016,HAM,Anthony Hall,Knot Dancer,Recreational,Pontoon,16,True,Google search,2014-07-21,2026-12-18
 C00017,HAM,Matthew Thomas,Lucky Dancer,Recreational,Sailboat,21,True,Google search,2014-08-13,2026-06-25
 C00018,NOR,Angela Hall,Knot Jewel,Recreational,Center console,26,True,Google search,2014-08-20,2025-11-19
 C00019,VB,Patricia Roberts,Reel Chaser,Commercial fishing,Sportfish,58,True,Marina walk-in,2014-09-09,2026-07-30
@@ -23,9 +23,9 @@ C00021,VB,Jessica Nelson,Second Jewel,Commercial fishing,Sportfish,42,True,Repea
 C00022,VB,Patricia Wilson,Wave Wind,Commercial fishing,Sportfish,30,True,Facebook,2014-12-02,2026-11-05
 C00023,HAM,Richard Turner,Lucky Wind,Commercial fishing,Sportfish,51,False,Google search,2014-12-17,2026-08-18
 C00024,HAM,Michael Garcia,Sea Spirit,Recreational,Sailboat,21,True,Google search,2014-12-19,2026-12-04
-C00025,VB,Susan Thomas,Bay Time,Commercial fishing,Sportfish,40,False,Boat show,2014-12-22,2026-10-02
+C00025,VB,Susan Thomas,Bay Time,Commercial fishing,Sportfish,40,False,Boat show,2014-12-22,2026-12-18
 C00026,HAM,James Wilson,Wind Daze,Recreational,Center console,34,True,Repeat slip tenant,2015-01-04,2026-11-27
-C00027,NOR,Paul Miller,Tide Runner,Recreational,Trawler,16,True,Facebook,2015-01-12,2026-12-02
+C00027,NOR,Paul Miller,Tide Runner,Recreational,Trawler,16,True,Facebook,2015-01-12,2026-12-18
 C00028,HAM,Robert Adams,Knot Spirit,Commercial fishing,Sportfish,47,False,Marina walk-in,2015-01-25,2026-11-05
 C00029,NOR,Thomas King,Lucky Daze,Recreational,Center console,25,True,Repeat slip tenant,2015-01-28,2026-10-06
 C00030,NOR,Paul Wilson,Wave Hunter,Recreational,Sailboat,29,True,Repeat slip tenant,2015-02-05,2026-09-15
@@ -47,8 +47,8 @@ C00045,HAM,Joseph Martin,Wave Hunter,Recreational,Center console,17,True,Marina 
 C00046,NOR,William Jackson,Gull Runner,Recreational,Trawler,28,True,Facebook,2015-08-14,2026-11-09
 C00047,NOR,Lisa Johnson,Second Dream,Recreational,Cruiser,28,False,Google search,2015-08-16,2025-07-18
 C00048,NOR,Susan Mitchell,Wave Spirit,Recreational,Center console,24,True,Referral,2015-08-19,2026-11-25
-C00049,HAM,Robert Williams,Lucky Spirit,Commercial fishing,Sportfish,46,True,Google search,2015-08-22,2026-11-20
-C00050,VB,Mary Thomas,Blue Hunter,Charter,Sportfish,39,True,Facebook,2015-09-15,2026-10-28
+C00049,HAM,Robert Williams,Lucky Spirit,Commercial fishing,Sportfish,46,True,Google search,2015-08-22,2026-12-19
+C00050,VB,Mary Thomas,Blue Hunter,Charter,Sportfish,39,True,Facebook,2015-09-15,2026-12-15
 C00051,NOR,Thomas Young,Blue Escape,Recreational,Trawler,20,True,Facebook,2015-09-30,2026-10-30
 C00052,VB,Mary Green,Lucky Dream,Recreational,Center console,16,False,Google search,2015-10-12,2026-09-11
 C00053,NOR,Patricia Carter,Wind Time,Recreational,Center console,28,False,Repeat slip tenant,2015-11-02,2025-04-22
@@ -64,7 +64,7 @@ C00062,VB,Matthew Wilson,Marsh Daze,Charter,Sportfish,39,True,Referral,2016-03-2
 C00063,VB,Megan Taylor,Wind Hunter,Recreational,Cruiser,24,True,Facebook,2016-04-03,2026-09-25
 C00064,NOR,Sarah Hall,Bay Escape,Commercial fishing,Sportfish,45,True,Google search,2016-04-06,2026-12-11
 C00065,NOR,Sarah White,Knot Dancer,Recreational,Sailboat,37,True,Google search,2016-04-13,2025-05-20
-C00066,VB,Daniel White,Reel Escape,Recreational,Pontoon,34,True,Google search,2016-04-24,2026-11-23
+C00066,VB,Daniel White,Reel Escape,Recreational,Pontoon,34,True,Google search,2016-04-24,2026-12-19
 C00067,VB,Barbara Williams,Knot Daze,Recreational,Sailboat,33,True,Google search,2016-04-25,2026-10-01
 C00068,NOR,Emily Taylor,Blue Hunter,Recreational,Sailboat,20,True,Referral,2016-04-27,2026-11-17
 C00069,NOR,Robert Brown,Reel Runner,Recreational,Center console,25,False,Repeat slip tenant,2016-05-01,2026-06-03
@@ -78,8 +78,8 @@ C00076,HAM,Daniel Young,Salt Chaser,Recreational,Cruiser,16,True,Marina walk-in,
 C00077,NOR,Linda Clark,Sea Therapy,Recreational,Sailboat,33,True,Google search,2016-08-05,2026-11-17
 C00078,VB,Mary Taylor,Gull Hunter,Recreational,Sailboat,26,False,Google search,2016-09-15,2026-11-03
 C00079,NOR,Rachel Smith,Knot Therapy,Commercial fishing,Sportfish,47,False,Referral,2016-10-05,2026-11-04
-C00080,NOR,Megan Garcia,Reel Time,Recreational,Sailboat,21,True,Repeat slip tenant,2016-10-09,2026-10-13
-C00081,NOR,Jennifer Nelson,Sea Daze,Recreational,Sailboat,20,True,Repeat slip tenant,2016-10-23,2026-11-11
+C00080,NOR,Megan Garcia,Reel Time,Recreational,Sailboat,21,True,Repeat slip tenant,2016-10-09,2026-12-17
+C00081,NOR,Jennifer Nelson,Sea Daze,Recreational,Sailboat,20,True,Repeat slip tenant,2016-10-23,2026-12-21
 C00082,HAM,Barbara Thomas,Wind Dream,Recreational,Cruiser,32,True,Marina walk-in,2016-10-24,2026-11-25
 C00083,NOR,Paul Roberts,Salt Dancer,Recreational,Center console,31,False,Referral,2016-10-28,2026-06-26
 C00084,NOR,Anthony Adams,Sea Time,Recreational,Cruiser,30,True,Repeat slip tenant,2016-11-24,2026-08-25
@@ -99,12 +99,12 @@ C00097,NOR,Michael Roberts,Reel Wind,Recreational,Center console,23,True,Referra
 C00098,NOR,Emily Wilson,Sea Runner,Commercial fishing,Sportfish,44,True,Google search,2017-03-09,2026-12-03
 C00099,HAM,David Moore,Harbor Jewel,Recreational,Sailboat,23,True,Boat show,2017-03-13,2025-05-16
 C00100,NOR,Carlos Taylor,Second Therapy,Recreational,Center console,20,True,Boat show,2017-03-26,2026-06-08
-C00101,VB,Jennifer Taylor,Bay Chaser,Commercial fishing,Sportfish,40,False,Facebook,2017-04-06,2026-11-12
+C00101,VB,Jennifer Taylor,Bay Chaser,Commercial fishing,Sportfish,40,False,Facebook,2017-04-06,2026-12-21
 C00102,VB,David Walker,Tide Chaser,Recreational,Center console,19,False,Referral,2017-04-14,2026-04-10
 C00103,VB,Michael Young,Marsh Time,Recreational,Center console,19,True,Boat show,2017-04-16,2026-08-03
-C00104,HAM,Rachel Smith,Sea Jewel,Charter,Sportfish,38,True,Referral,2017-04-18,2026-12-12
+C00104,HAM,Rachel Smith,Sea Jewel,Charter,Sportfish,38,True,Referral,2017-04-18,2026-12-17
 C00105,VB,Jennifer White,Gull Spirit,Recreational,Center console,17,True,Google search,2017-04-21,2026-11-12
-C00106,VB,Patricia Taylor,Blue Spirit,Recreational,Sailboat,27,True,Repeat slip tenant,2017-04-25,2026-12-14
+C00106,VB,Patricia Taylor,Blue Spirit,Recreational,Sailboat,27,True,Repeat slip tenant,2017-04-25,2026-12-21
 C00107,VB,Susan Davis,Bay Dancer,Recreational,Cruiser,32,True,Google search,2017-06-02,2025-12-05
 C00108,NOR,Paul Thomas,Salt Dream,Commercial fishing,Sportfish,43,True,Boat show,2017-06-11,2026-11-24
 C00109,HAM,Matthew Brown,Tide Wind,Charter,Sportfish,36,True,Google search,2017-06-12,2026-07-15
@@ -186,7 +186,7 @@ C00184,HAM,Megan Turner,Wind Jewel,Recreational,Center console,16,True,Google se
 C00185,VB,Anthony Mitchell,Blue Spirit,Recreational,Center console,29,False,Google search,2019-05-08,2026-06-05
 C00186,HAM,Steven Young,Bay Runner,Recreational,Center console,16,True,Referral,2019-05-19,2026-11-09
 C00187,VB,Sarah Walker,Knot Chaser,Recreational,Sailboat,37,True,Google search,2019-05-27,2026-03-31
-C00188,NOR,Matthew Green,Second Chaser,Recreational,Sailboat,21,True,Google search,2019-05-28,2026-11-11
+C00188,NOR,Matthew Green,Second Chaser,Recreational,Sailboat,21,True,Google search,2019-05-28,2026-12-18
 C00189,HAM,Robert Harris,Gull Spirit,Charter,Sportfish,47,True,Google search,2019-06-05,2026-11-20
 C00190,HAM,Matthew Moore,Gull Escape,Recreational,Center console,32,True,Referral,2019-06-11,2026-12-04
 C00191,HAM,Paul Adams,Marsh Escape,Charter,Sportfish,43,True,Referral,2019-06-13,2026-11-19
@@ -254,9 +254,9 @@ C00252,HAM,Megan Scott,Marsh Jewel,Charter,Sportfish,29,True,Google search,2020-
 C00253,NOR,Richard Young,Wind Spirit,Recreational,Cruiser,24,True,Referral,2020-10-04,2026-12-04
 C00254,VB,John Green,Bay Hunter,Recreational,Cruiser,24,False,Marina walk-in,2020-10-15,2026-06-05
 C00255,NOR,John Adams,Wind Chaser,Recreational,Sailboat,27,False,Google search,2020-10-21,2025-08-07
-C00256,VB,Elizabeth Clark,Second Wind,Recreational,Trawler,28,True,Referral,2020-10-21,2026-12-12
+C00256,VB,Elizabeth Clark,Second Wind,Recreational,Trawler,28,True,Referral,2020-10-21,2026-12-17
 C00257,HAM,Linda Martin,Tide Daze,Recreational,Bowrider,21,True,Boat show,2020-10-26,2026-11-11
-C00258,VB,Carlos Harris,Salt Therapy,Commercial fishing,Sportfish,48,False,Google search,2020-11-05,2026-11-16
+C00258,VB,Carlos Harris,Salt Therapy,Commercial fishing,Sportfish,48,False,Google search,2020-11-05,2026-12-16
 C00259,NOR,Emily Scott,Gull Time,Recreational,Cruiser,28,True,Boat show,2020-11-27,2026-11-02
 C00260,NOR,Andrew Baker,Lucky Runner,Commercial fishing,Sportfish,50,True,Referral,2020-12-09,2026-10-22
 C00261,VB,Joseph Phillips,Wave Therapy,Commercial fishing,Sportfish,48,True,Marina walk-in,2020-12-17,2025-05-17
@@ -287,7 +287,7 @@ C00285,VB,John Brown,Wind Dancer,Recreational,Center console,22,False,Google sea
 C00286,NOR,Mark Williams,Knot Dancer,Recreational,Center console,21,True,Boat show,2021-04-09,2026-11-06
 C00287,VB,David Jackson,Gull Dream,Recreational,Bowrider,28,True,Boat show,2021-04-20,2026-10-15
 C00288,VB,Matthew Smith,Wave Wind,Recreational,Bowrider,23,True,Facebook,2021-04-20,2026-09-17
-C00289,NOR,Karen Anderson,Lucky Time,Commercial fishing,Sportfish,44,True,Marina walk-in,2021-04-23,2026-10-27
+C00289,NOR,Karen Anderson,Lucky Time,Commercial fishing,Sportfish,44,True,Marina walk-in,2021-04-23,2026-12-15
 C00290,VB,Sarah Davis,Sea Escape,Recreational,Cruiser,25,True,Referral,2021-04-23,2026-07-07
 C00291,HAM,John Adams,Salt Time,Recreational,Cruiser,38,True,Google search,2021-04-24,2026-10-22
 C00292,HAM,Patricia King,Reel Spirit,Recreational,Pontoon,32,True,Marina walk-in,2021-04-25,2026-11-23
@@ -364,7 +364,7 @@ C00362,NOR,Anthony Garcia,Wind Escape,Commercial fishing,Sportfish,40,True,Googl
 C00363,VB,Matthew Moore,Blue Therapy,Commercial fishing,Sportfish,61,True,Google search,2022-06-07,2026-10-22
 C00364,NOR,Andrew Davis,Harbor Wind,Recreational,Sailboat,28,True,Referral,2022-06-08,2026-10-01
 C00365,HAM,Carlos Mitchell,Lucky Hunter,Recreational,Cruiser,25,False,Referral,2022-06-09,2026-12-11
-C00366,NOR,Richard Roberts,Knot Therapy,Commercial fishing,Sportfish,33,True,Google search,2022-06-09,2026-12-03
+C00366,NOR,Richard Roberts,Knot Therapy,Commercial fishing,Sportfish,33,True,Google search,2022-06-09,2026-12-17
 C00367,VB,Mark Wright,Second Hunter,Recreational,Cruiser,26,False,Google search,2022-06-09,2026-08-25
 C00368,VB,Michael King,Wind Therapy,Recreational,Pontoon,16,False,Marina walk-in,2022-06-10,
 C00369,HAM,Steven Anderson,Tide Chaser,Recreational,Sailboat,16,False,Marina walk-in,2022-06-13,2026-06-04
@@ -387,7 +387,7 @@ C00385,NOR,Elizabeth White,Wave Jewel,Recreational,Center console,28,False,Refer
 C00386,HAM,Joseph White,Lucky Time,Recreational,Pontoon,33,False,Repeat slip tenant,2022-08-10,2025-11-07
 C00387,NOR,Anthony Scott,Blue Jewel,Recreational,Sailboat,28,True,Referral,2022-08-10,2026-07-31
 C00388,NOR,Michael Thomas,Lucky Dancer,Recreational,Pontoon,22,False,Google search,2022-08-11,2025-07-07
-C00389,VB,John Nelson,Reel Time,Commercial fishing,Sportfish,50,False,Referral,2022-08-13,2026-09-28
+C00389,VB,John Nelson,Reel Time,Commercial fishing,Sportfish,50,False,Referral,2022-08-13,2026-12-17
 C00390,VB,Emily White,Harbor Spirit,Recreational,Cruiser,16,False,Marina walk-in,2022-08-22,
 C00391,VB,Megan Moore,Blue Therapy,Commercial fishing,Sportfish,34,False,Referral,2022-08-27,2026-08-04
 C00392,HAM,Robert Thomas,Gull Wind,Recreational,Center console,38,True,Facebook,2022-08-29,2026-11-14
@@ -451,7 +451,7 @@ C00449,NOR,William Baker,Harbor Chaser,Charter,Sportfish,32,False,Google search,
 C00450,NOR,James Adams,Lucky Daze,Recreational,Sailboat,25,True,Repeat slip tenant,2023-03-18,2026-09-19
 C00451,NOR,Daniel White,Salt Dream,Charter,Sportfish,30,True,Referral,2023-03-21,2026-08-25
 C00452,NOR,John Nelson,Salt Therapy,Recreational,Trawler,16,False,Referral,2023-03-29,2026-11-14
-C00453,VB,Daniel King,Gull Time,Recreational,Trawler,26,False,Referral,2023-04-01,2026-06-11
+C00453,VB,Daniel King,Gull Time,Recreational,Trawler,26,False,Referral,2023-04-01,2026-12-16
 C00454,VB,Patricia Mitchell,Bay Jewel,Recreational,Bowrider,24,False,Boat show,2023-04-03,2026-12-12
 C00455,HAM,Matthew Carter,Harbor Time,Commercial fishing,Sportfish,46,False,Facebook,2023-04-07,2025-07-25
 C00456,NOR,Barbara Baker,Second Runner,Recreational,Center console,18,False,Google search,2023-04-07,2026-05-14
@@ -486,7 +486,7 @@ C00484,HAM,Lisa Thomas,Tide Runner,Recreational,Sailboat,24,True,Repeat slip ten
 C00485,NOR,Nancy Smith,Second Wind,Charter,Sportfish,39,True,Referral,2023-07-09,2026-10-29
 C00486,VB,Ashley Clark,Lucky Wind,Recreational,Cruiser,32,False,Marina walk-in,2023-07-09,2026-07-14
 C00487,NOR,Karen Baker,Marsh Time,Recreational,Pontoon,27,True,Referral,2023-07-13,2026-11-02
-C00488,NOR,Anthony Miller,Bay Daze,Recreational,Bowrider,16,False,Google search,2023-07-14,2026-11-09
+C00488,NOR,Anthony Miller,Bay Daze,Recreational,Bowrider,16,False,Google search,2023-07-14,2026-12-17
 C00489,NOR,Carlos Adams,Bay Dream,Recreational,Center console,16,False,Marina walk-in,2023-07-16,2026-10-08
 C00490,NOR,Lisa Anderson,Knot Dancer,Recreational,Sailboat,16,False,Repeat slip tenant,2023-07-17,
 C00491,NOR,Barbara Carter,Sea Jewel,Recreational,Center console,21,False,Referral,2023-07-22,2026-11-23
@@ -511,7 +511,7 @@ C00509,VB,Carlos Martin,Tide Therapy,Recreational,Bowrider,16,False,Google searc
 C00510,VB,Robert Young,Sea Jewel,Charter,Sportfish,34,False,Google search,2023-09-24,2026-10-12
 C00511,VB,Jessica Thomas,Wave Jewel,Recreational,Center console,20,False,Facebook,2023-09-24,2025-04-25
 C00512,VB,Michael Green,Gull Daze,Recreational,Bowrider,16,False,Google search,2023-09-27,2026-05-07
-C00513,NOR,Thomas Turner,Second Therapy,Recreational,Cruiser,24,True,Google search,2023-09-29,2026-10-28
+C00513,NOR,Thomas Turner,Second Therapy,Recreational,Cruiser,24,True,Google search,2023-09-29,2026-12-16
 C00514,HAM,Andrew Lewis,Knot Jewel,Commercial fishing,Sportfish,42,True,Marina walk-in,2023-10-03,2026-12-11
 C00515,HAM,Barbara Carter,Wave Hunter,Recreational,Sailboat,33,False,Google search,2023-10-19,2025-08-18
 C00516,HAM,Jessica Williams,Marsh Jewel,Recreational,Sailboat,17,False,Marina walk-in,2023-10-19,2026-09-25
@@ -527,7 +527,7 @@ C00525,VB,Megan Anderson,Reel Time,Recreational,Center console,16,False,Marina w
 C00526,NOR,Emily Young,Sea Time,Recreational,Sailboat,28,True,Marina walk-in,2023-12-03,2026-11-30
 C00527,HAM,Joseph Jones,Lucky Wind,Recreational,Center console,23,False,Google search,2023-12-06,2025-03-11
 C00528,NOR,Anthony Williams,Reel Therapy,Recreational,Center console,28,False,Boat show,2023-12-08,2026-04-13
-C00529,NOR,John Anderson,Wind Jewel,Commercial fishing,Sportfish,45,False,Repeat slip tenant,2023-12-09,2026-11-17
+C00529,NOR,John Anderson,Wind Jewel,Commercial fishing,Sportfish,45,False,Repeat slip tenant,2023-12-09,2026-12-15
 C00530,NOR,Andrew Moore,Blue Dream,Commercial fishing,Sportfish,38,False,Marina walk-in,2023-12-10,2026-11-23
 C00531,HAM,Sarah Wilson,Second Dream,Charter,Sportfish,33,False,Boat show,2023-12-12,2026-08-27
 C00532,VB,Andrew Mitchell,Bay Dancer,Recreational,Center console,28,False,Marina walk-in,2023-12-16,2025-04-10
@@ -607,12 +607,12 @@ C00605,HAM,Joseph Roberts,Wind Jewel,Charter,Sportfish,54,False,Repeat slip tena
 C00606,VB,Elizabeth Wilson,Blue Hunter,Recreational,Trawler,31,False,Referral,2024-07-08,2026-08-31
 C00607,NOR,Patricia Turner,Second Time,Charter,Sportfish,34,True,Repeat slip tenant,2024-07-11,2026-12-08
 C00608,NOR,David White,Bay Dancer,Recreational,Trawler,35,True,Boat show,2024-07-16,2026-07-06
-C00609,VB,Rachel Nelson,Sea Chaser,Recreational,Sailboat,37,True,Referral,2024-07-19,2026-06-29
+C00609,VB,Rachel Nelson,Sea Chaser,Recreational,Sailboat,37,True,Referral,2024-07-19,2026-12-21
 C00610,VB,Megan Walker,Marsh Dancer,Charter,Sportfish,28,False,Google search,2024-07-25,2026-10-06
 C00611,NOR,Megan Baker,Wind Therapy,Commercial fishing,Sportfish,52,True,Marina walk-in,2024-07-26,2026-10-05
 C00612,VB,Jessica Anderson,Sea Dancer,Recreational,Trawler,19,False,Google search,2024-07-27,2025-07-10
 C00613,VB,Jessica Roberts,Second Hunter,Charter,Sportfish,44,False,Referral,2024-08-11,2026-02-04
-C00614,NOR,Robert Moore,Wind Wind,Charter,Sportfish,33,False,Marina walk-in,2024-08-14,2026-08-31
+C00614,NOR,Robert Moore,Wind Wind,Charter,Sportfish,33,False,Marina walk-in,2024-08-14,2026-12-18
 C00615,VB,John Turner,Second Wind,Commercial fishing,Sportfish,35,False,Referral,2024-08-18,2026-08-05
 C00616,NOR,Karen Adams,Wave Escape,Charter,Sportfish,39,False,Google search,2024-08-21,2026-08-14
 C00617,NOR,Nancy Harris,Tide Dream,Recreational,Sailboat,17,False,Boat show,2024-08-22,2025-01-01
@@ -847,7 +847,7 @@ C00845,VB,Angela King,Reel Therapy,Recreational,Sailboat,32,False,Referral,2025-
 C00846,NOR,John Turner,Blue Therapy,Recreational,Trawler,32,False,Facebook,2025-04-22,2026-12-03
 C00847,VB,Rachel Phillips,Reel Runner,Recreational,Trawler,25,True,Repeat slip tenant,2025-04-22,2026-07-21
 C00848,NOR,Daniel Anderson,Blue Spirit,Recreational,Center console,29,False,Facebook,2025-04-24,2025-09-19
-C00849,NOR,Mary Anderson,Tide Chaser,Commercial fishing,Sportfish,58,False,Google search,2025-04-24,2026-09-21
+C00849,NOR,Mary Anderson,Tide Chaser,Commercial fishing,Sportfish,58,False,Google search,2025-04-24,2026-12-15
 C00850,NOR,William Hall,Bay Dream,Recreational,Sailboat,27,False,Marina walk-in,2025-04-26,2026-06-04
 C00851,VB,Emily King,Sea Spirit,Recreational,Center console,35,False,Referral,2025-04-26,2026-07-09
 C00852,NOR,Linda Clark,Wave Dancer,Recreational,Cruiser,27,True,Referral,2025-04-27,2026-09-07
@@ -887,13 +887,13 @@ C00885,VB,Patricia King,Gull Wind,Recreational,Center console,22,True,Facebook,2
 C00886,VB,Jessica Garcia,Bay Daze,Recreational,Center console,21,False,Referral,2025-05-13,2026-11-25
 C00887,HAM,Sarah Baker,Harbor Dancer,Recreational,Center console,22,True,Facebook,2025-05-14,2026-05-23
 C00888,VB,John Nelson,Wind Chaser,Charter,Sportfish,41,False,Repeat slip tenant,2025-05-15,2026-12-14
-C00889,VB,Sarah Thomas,Knot Jewel,Recreational,Center console,30,False,Facebook,2025-05-15,2026-10-16
+C00889,VB,Sarah Thomas,Knot Jewel,Recreational,Center console,30,False,Facebook,2025-05-15,2026-12-21
 C00890,NOR,James Scott,Blue Therapy,Recreational,Trawler,23,False,Google search,2025-05-17,2025-11-27
 C00891,HAM,Jennifer Thomas,Blue Daze,Recreational,Cruiser,21,False,Facebook,2025-05-18,
 C00892,NOR,Paul Harris,Harbor Time,Recreational,Pontoon,34,True,Google search,2025-05-18,2026-10-23
 C00893,VB,Linda Garcia,Wave Wind,Commercial fishing,Sportfish,41,True,Google search,2025-05-18,2026-09-01
 C00894,HAM,Matthew Martin,Salt Daze,Recreational,Trawler,27,False,Referral,2025-05-19,2026-05-11
-C00895,HAM,Sarah Scott,Knot Daze,Commercial fishing,Sportfish,41,True,Referral,2025-05-19,2026-08-03
+C00895,HAM,Sarah Scott,Knot Daze,Commercial fishing,Sportfish,41,True,Referral,2025-05-19,2026-12-18
 C00896,VB,David White,Tide Therapy,Recreational,Cruiser,39,False,Google search,2025-05-19,2026-10-14
 C00897,VB,Matthew King,Second Escape,Recreational,Center console,19,True,Google search,2025-05-19,2026-05-13
 C00898,VB,Megan King,Blue Runner,Recreational,Bowrider,16,False,Marina walk-in,2025-05-19,
@@ -957,7 +957,7 @@ C00955,HAM,Steven Mitchell,Knot Time,Recreational,Center console,27,True,Marina 
 C00956,VB,Steven Martin,Blue Chaser,Recreational,Bowrider,29,False,Repeat slip tenant,2025-06-16,2026-08-31
 C00957,NOR,Anthony Walker,Bay Jewel,Recreational,Center console,21,False,Google search,2025-06-17,2025-07-22
 C00958,VB,Daniel Moore,Second Runner,Recreational,Bowrider,24,False,Referral,2025-06-17,
-C00959,VB,Matthew Hall,Tide Escape,Recreational,Center console,16,False,Referral,2025-06-17,2026-10-05
+C00959,VB,Matthew Hall,Tide Escape,Recreational,Center console,16,False,Referral,2025-06-17,2026-12-21
 C00960,VB,John Taylor,Marsh Dream,Recreational,Center console,16,False,Marina walk-in,2025-06-17,2026-04-02
 C00961,HAM,Elizabeth Adams,Sea Chaser,Recreational,Cruiser,35,True,Google search,2025-06-18,2026-11-24
 C00962,NOR,David Roberts,Marsh Escape,Recreational,Pontoon,17,False,Google search,2025-06-18,2025-08-19
@@ -1011,11 +1011,11 @@ C01009,NOR,Patricia Turner,Marsh Time,Recreational,Center console,33,True,Repeat
 C01010,NOR,Ashley Phillips,Bay Dream,Recreational,Pontoon,28,False,Referral,2025-07-14,
 C01011,NOR,Emily Clark,Blue Escape,Recreational,Bowrider,23,False,Google search,2025-07-15,2026-06-02
 C01012,NOR,Megan Hall,Marsh Time,Recreational,Bowrider,23,True,Referral,2025-07-16,2026-08-17
-C01013,NOR,Robert Hall,Marsh Hunter,Recreational,Center console,27,False,Marina walk-in,2025-07-17,2026-06-22
+C01013,NOR,Robert Hall,Marsh Hunter,Recreational,Center console,27,False,Marina walk-in,2025-07-17,2026-12-16
 C01014,NOR,Mark Adams,Reel Spirit,Recreational,Center console,28,False,Google search,2025-07-17,2026-03-14
 C01015,VB,Richard Martin,Wind Jewel,Recreational,Bowrider,16,False,Google search,2025-07-17,
 C01016,HAM,David Baker,Salt Jewel,Charter,Sportfish,37,False,Facebook,2025-07-18,2026-10-14
-C01017,VB,Sarah Jackson,Wind Dream,Recreational,Sailboat,22,True,Marina walk-in,2025-07-19,2026-10-10
+C01017,VB,Sarah Jackson,Wind Dream,Recreational,Sailboat,22,True,Marina walk-in,2025-07-19,2026-12-16
 C01018,VB,Megan Thomas,Wind Wind,Recreational,Cruiser,25,False,Referral,2025-07-19,2026-06-30
 C01019,HAM,Linda Thomas,Second Escape,Recreational,Center console,32,False,Marina walk-in,2025-07-20,
 C01020,VB,Thomas Jackson,Sea Hunter,Recreational,Pontoon,31,False,Marina walk-in,2025-07-21,2026-02-09
@@ -1049,7 +1049,7 @@ C01047,NOR,Steven Brown,Tide Chaser,Recreational,Cruiser,35,False,Google search,
 C01048,NOR,Linda Wilson,Salt Dream,Commercial fishing,Sportfish,44,False,Boat show,2025-08-09,2026-11-30
 C01049,HAM,Mary Hall,Second Spirit,Commercial fishing,Sportfish,34,False,Referral,2025-08-10,2025-12-02
 C01050,HAM,Paul Hall,Wave Jewel,Recreational,Cruiser,36,False,Google search,2025-08-12,
-C01051,NOR,James Lewis,Bay Jewel,Recreational,Center console,22,False,Google search,2025-08-13,2026-04-06
+C01051,NOR,James Lewis,Bay Jewel,Recreational,Center console,22,False,Google search,2025-08-13,2026-12-19
 C01052,NOR,William Clark,Tide Therapy,Recreational,Trawler,25,True,Marina walk-in,2025-08-13,2026-11-05
 C01053,VB,Carlos Lewis,Second Spirit,Recreational,Center console,36,False,Referral,2025-08-13,2026-09-25
 C01054,HAM,Paul Moore,Sea Runner,Recreational,Pontoon,16,False,Marina walk-in,2025-08-14,2026-02-10
@@ -1071,7 +1071,7 @@ C01069,VB,Richard Wilson,Salt Daze,Recreational,Bowrider,29,False,Repeat slip te
 C01070,VB,Carlos Adams,Blue Daze,Recreational,Bowrider,23,False,Google search,2025-08-22,2026-09-23
 C01071,HAM,James White,Bay Hunter,Charter,Sportfish,30,True,Boat show,2025-08-23,2026-10-21
 C01072,NOR,Thomas Phillips,Reel Jewel,Recreational,Pontoon,32,True,Boat show,2025-08-23,2026-03-02
-C01073,VB,Thomas Adams,Wind Dancer,Charter,Sportfish,35,False,Referral,2025-08-23,2026-09-15
+C01073,VB,Thomas Adams,Wind Dancer,Charter,Sportfish,35,False,Referral,2025-08-23,2026-12-16
 C01074,VB,Mark Williams,Lucky Dancer,Charter,Sportfish,44,False,Facebook,2025-08-23,2026-12-14
 C01075,NOR,Angela Garcia,Wave Runner,Recreational,Pontoon,19,True,Referral,2025-08-24,2026-10-03
 C01076,VB,Elizabeth Taylor,Gull Dancer,Commercial fishing,Sportfish,51,False,Boat show,2025-08-24,2026-05-27
@@ -1121,7 +1121,7 @@ C01119,VB,William Taylor,Salt Wind,Recreational,Center console,29,False,Referral
 C01120,HAM,Linda Wright,Marsh Dancer,Commercial fishing,Sportfish,47,False,Referral,2025-09-21,2026-11-28
 C01121,NOR,James Anderson,Wave Daze,Commercial fishing,Sportfish,56,False,Google search,2025-09-22,2026-11-11
 C01122,VB,Mary Garcia,Gull Escape,Charter,Sportfish,31,False,Marina walk-in,2025-09-22,2026-06-30
-C01123,VB,William Phillips,Salt Time,Recreational,Trawler,31,False,Google search,2025-09-22,2026-03-06
+C01123,VB,William Phillips,Salt Time,Recreational,Trawler,31,False,Google search,2025-09-22,2026-12-19
 C01124,VB,Angela Baker,Blue Spirit,Recreational,Sailboat,30,False,Boat show,2025-09-22,2026-04-01
 C01125,HAM,Nancy Brown,Knot Therapy,Recreational,Center console,25,True,Repeat slip tenant,2025-09-23,2026-09-21
 C01126,VB,Megan Adams,Wind Dancer,Recreational,Center console,16,False,Google search,2025-09-24,2025-09-30
@@ -1137,7 +1137,7 @@ C01135,HAM,Jessica Brown,Sea Dream,Recreational,Sailboat,33,False,Boat show,2025
 C01136,NOR,Robert Taylor,Blue Wind,Commercial fishing,Sportfish,39,False,Referral,2025-10-01,2026-10-23
 C01137,VB,Rachel Martin,Salt Daze,Commercial fishing,Sportfish,48,False,Referral,2025-10-01,
 C01138,VB,Emily Wilson,Wind Wind,Recreational,Center console,19,True,Google search,2025-10-01,2026-09-08
-C01139,HAM,Patricia Nelson,Knot Wind,Recreational,Bowrider,16,False,Marina walk-in,2025-10-03,
+C01139,HAM,Patricia Nelson,Knot Wind,Recreational,Bowrider,16,False,Marina walk-in,2025-10-03,2026-12-21
 C01140,VB,Steven Miller,Blue Hunter,Recreational,Trawler,16,False,Marina walk-in,2025-10-04,2026-05-12
 C01141,NOR,William Hall,Harbor Hunter,Charter,Sportfish,36,True,Google search,2025-10-06,2026-06-29
 C01142,NOR,Jessica Wright,Second Spirit,Recreational,Center console,19,False,Referral,2025-10-06,2026-11-18
@@ -1173,8 +1173,8 @@ C01171,VB,James Mitchell,Wave Time,Recreational,Center console,19,False,Referral
 C01172,HAM,Mark Williams,Marsh Daze,Recreational,Bowrider,39,False,Referral,2025-10-24,2026-03-20
 C01173,NOR,Paul Miller,Marsh Dancer,Commercial fishing,Sportfish,43,False,Referral,2025-10-24,2026-09-02
 C01174,NOR,Barbara Young,Blue Spirit,Recreational,Cruiser,27,False,Google search,2025-10-24,
-C01175,NOR,Joseph Hall,Second Hunter,Recreational,Sailboat,19,False,Google search,2025-10-24,2026-05-23
-C01176,VB,Richard Hall,Tide Spirit,Recreational,Center console,16,False,Repeat slip tenant,2025-10-24,2026-09-29
+C01175,NOR,Joseph Hall,Second Hunter,Recreational,Sailboat,19,False,Google search,2025-10-24,2026-12-19
+C01176,VB,Richard Hall,Tide Spirit,Recreational,Center console,16,False,Repeat slip tenant,2025-10-24,2026-12-18
 C01177,HAM,Anthony Brown,Second Dancer,Recreational,Center console,29,False,Google search,2025-10-26,2026-09-14
 C01178,VB,John Lewis,Gull Therapy,Recreational,Pontoon,24,False,Google search,2025-10-26,
 C01179,HAM,Susan King,Salt Spirit,Recreational,Pontoon,16,False,Referral,2025-10-27,2026-07-21
@@ -1225,7 +1225,7 @@ C01223,VB,Ashley Adams,Marsh Wind,Commercial fishing,Sportfish,50,True,Referral,
 C01224,VB,Emily Taylor,Wind Runner,Recreational,Center console,23,True,Referral,2025-11-24,2026-05-04
 C01225,VB,Emily Anderson,Sea Hunter,Commercial fishing,Sportfish,39,True,Referral,2025-11-24,2026-06-26
 C01226,HAM,Richard Green,Harbor Dancer,Recreational,Cruiser,22,False,Marina walk-in,2025-11-26,2026-11-25
-C01227,VB,Mary Adams,Harbor Time,Commercial fishing,Sportfish,52,False,Boat show,2025-11-27,2026-06-15
+C01227,VB,Mary Adams,Harbor Time,Commercial fishing,Sportfish,52,False,Boat show,2025-11-27,2026-12-18
 C01228,VB,Carlos Jones,Tide Dancer,Recreational,Center console,23,False,Marina walk-in,2025-11-27,2026-09-30
 C01229,HAM,Anthony Adams,Wind Time,Recreational,Center console,28,False,Marina walk-in,2025-12-01,2026-08-22
 C01230,VB,Daniel Baker,Reel Dancer,Recreational,Sailboat,23,False,Referral,2025-12-01,2026-08-27
@@ -1283,7 +1283,7 @@ C01281,VB,Megan Nelson,Second Dancer,Recreational,Pontoon,16,True,Referral,2026-
 C01282,HAM,Karen Smith,Wave Dream,Recreational,Center console,19,False,Marina walk-in,2026-01-26,2026-02-16
 C01283,NOR,Mary Carter,Wave Hunter,Recreational,Center console,23,False,Marina walk-in,2026-01-26,2026-07-14
 C01284,NOR,Linda Adams,Sea Time,Recreational,Bowrider,26,False,Boat show,2026-01-26,2026-11-16
-C01285,NOR,Ashley White,Blue Dancer,Charter,Sportfish,33,False,Facebook,2026-01-27,2026-06-19
+C01285,NOR,Ashley White,Blue Dancer,Charter,Sportfish,33,False,Facebook,2026-01-27,2026-12-15
 C01286,VB,Sarah Brown,Harbor Dancer,Recreational,Center console,20,False,Referral,2026-01-28,2026-05-16
 C01287,VB,Mark Phillips,Sea Jewel,Recreational,Center console,43,True,Repeat slip tenant,2026-01-28,2026-02-14
 C01288,VB,Steven Green,Bay Spirit,Charter,Sportfish,34,False,Google search,2026-02-01,2026-10-30
@@ -1292,7 +1292,7 @@ C01290,VB,Susan Harris,Salt Spirit,Recreational,Pontoon,30,False,Referral,2026-0
 C01291,VB,Matthew Taylor,Wave Hunter,Recreational,Bowrider,23,False,Boat show,2026-02-03,
 C01292,VB,Mary Taylor,Knot Hunter,Recreational,Bowrider,22,False,Google search,2026-02-04,2026-10-02
 C01293,VB,Daniel Hall,Lucky Dream,Recreational,Trawler,17,False,Facebook,2026-02-07,2026-03-09
-C01294,NOR,Anthony Adams,Tide Escape,Recreational,Center console,22,True,Referral,2026-02-10,2026-08-14
+C01294,NOR,Anthony Adams,Tide Escape,Recreational,Center console,22,True,Referral,2026-02-10,2026-12-19
 C01295,NOR,Thomas Scott,Blue Chaser,Recreational,Sailboat,31,False,Google search,2026-02-10,2026-10-19
 C01296,HAM,Sarah Davis,Reel Hunter,Recreational,Sailboat,21,False,Repeat slip tenant,2026-02-11,2026-10-27
 C01297,VB,Richard King,Reel Wind,Recreational,Sailboat,33,False,Repeat slip tenant,2026-02-11,2026-10-30
@@ -1301,7 +1301,7 @@ C01299,VB,Matthew Carter,Sea Dancer,Commercial fishing,Sportfish,33,False,Facebo
 C01300,VB,Barbara Martin,Blue Dream,Charter,Sportfish,39,True,Google search,2026-02-15,2026-11-20
 C01301,VB,Carlos Roberts,Wind Runner,Recreational,Center console,28,False,Repeat slip tenant,2026-02-15,2026-05-06
 C01302,NOR,Megan Turner,Salt Spirit,Recreational,Bowrider,27,False,Marina walk-in,2026-02-17,2026-11-30
-C01303,NOR,Thomas Johnson,Wave Spirit,Recreational,Pontoon,40,False,Referral,2026-02-17,2026-04-14
+C01303,NOR,Thomas Johnson,Wave Spirit,Recreational,Pontoon,40,False,Referral,2026-02-17,2026-12-18
 C01304,NOR,Rachel Clark,Blue Escape,Recreational,Sailboat,37,True,Google search,2026-02-19,2026-12-10
 C01305,HAM,John Lewis,Tide Runner,Recreational,Center console,22,False,Facebook,2026-02-20,2026-11-17
 C01306,HAM,Karen Wilson,Gull Runner,Recreational,Center console,17,False,Google search,2026-02-20,2026-06-19
@@ -1358,7 +1358,7 @@ C01356,VB,Richard Martin,Sea Therapy,Charter,Sportfish,35,False,Repeat slip tena
 C01357,VB,Susan Carter,Second Chaser,Charter,Sportfish,32,False,Marina walk-in,2026-03-23,2026-08-26
 C01358,VB,Rachel Adams,Second Jewel,Recreational,Bowrider,29,True,Boat show,2026-03-23,2026-11-24
 C01359,NOR,Paul Brown,Wave Spirit,Recreational,Cruiser,32,False,Referral,2026-03-24,
-C01360,VB,Mark Green,Second Chaser,Recreational,Trawler,27,False,Boat show,2026-03-24,2026-04-24
+C01360,VB,Mark Green,Second Chaser,Recreational,Trawler,27,False,Boat show,2026-03-24,2026-12-15
 C01361,VB,Lisa Turner,Bay Therapy,Recreational,Sailboat,35,False,Google search,2026-03-25,
 C01362,VB,Lisa King,Blue Hunter,Recreational,Center console,30,True,Referral,2026-03-26,2026-11-04
 C01363,VB,Thomas Thomas,Marsh Wind,Recreational,Sailboat,16,False,Boat show,2026-03-27,2026-10-27
@@ -1399,7 +1399,7 @@ C01397,VB,Elizabeth Baker,Knot Escape,Recreational,Center console,40,False,Marin
 C01398,NOR,David Smith,Lucky Time,Recreational,Bowrider,37,False,Google search,2026-04-20,2026-09-11
 C01399,NOR,Linda Carter,Sea Daze,Recreational,Center console,25,False,Referral,2026-04-20,2026-08-31
 C01400,VB,Sarah Scott,Knot Dream,Recreational,Center console,33,False,Boat show,2026-04-20,2026-10-07
-C01401,VB,Megan Anderson,Salt Jewel,Recreational,Cruiser,18,True,Facebook,2026-04-20,2026-10-08
+C01401,VB,Megan Anderson,Salt Jewel,Recreational,Cruiser,18,True,Facebook,2026-04-20,2026-12-21
 C01402,VB,Karen Moore,Tide Spirit,Recreational,Sailboat,24,False,Google search,2026-04-20,2026-11-30
 C01403,VB,Joseph Taylor,Reel Hunter,Recreational,Center console,24,False,Repeat slip tenant,2026-04-20,2026-07-13
 C01404,VB,Anthony Hall,Bay Daze,Recreational,Cruiser,24,False,Boat show,2026-04-21,2026-08-18
@@ -1431,9 +1431,9 @@ C01429,VB,Richard Lewis,Wind Jewel,Recreational,Cruiser,33,False,Google search,2
 C01430,NOR,Ashley Hall,Bay Escape,Commercial fishing,Sportfish,34,False,Marina walk-in,2026-05-07,2026-10-10
 C01431,VB,Robert Turner,Gull Runner,Recreational,Center console,28,False,Google search,2026-05-08,
 C01432,VB,Emily Jones,Blue Jewel,Recreational,Center console,16,True,Facebook,2026-05-08,2026-06-30
-C01433,VB,Rachel Adams,Sea Wind,Recreational,Cruiser,23,False,Referral,2026-05-09,2026-12-01
-C01434,VB,Carlos Jones,Harbor Daze,Recreational,Sailboat,50,True,Facebook,2026-05-09,2026-09-04
-C01435,HAM,David Turner,Second Hunter,Charter,Sportfish,41,False,Referral,2026-05-10,2026-10-21
+C01433,VB,Rachel Adams,Sea Wind,Recreational,Cruiser,23,False,Referral,2026-05-09,2026-12-21
+C01434,VB,Carlos Jones,Harbor Daze,Recreational,Sailboat,50,True,Facebook,2026-05-09,2026-12-18
+C01435,HAM,David Turner,Second Hunter,Charter,Sportfish,41,False,Referral,2026-05-10,2026-12-17
 C01436,VB,Richard Thomas,Lucky Wind,Recreational,Cruiser,26,False,Facebook,2026-05-10,2026-11-25
 C01437,VB,William Anderson,Tide Dream,Recreational,Center console,22,False,Boat show,2026-05-10,2026-10-09
 C01438,VB,David Harris,Lucky Spirit,Charter,Sportfish,43,True,Repeat slip tenant,2026-05-10,2026-07-29
@@ -1443,7 +1443,7 @@ C01441,VB,William Walker,Second Wind,Charter,Sportfish,31,True,Referral,2026-05-
 C01442,VB,Joseph Davis,Tide Spirit,Recreational,Cruiser,21,False,Marina walk-in,2026-05-12,2026-11-27
 C01443,NOR,Steven Lewis,Sea Escape,Commercial fishing,Sportfish,46,True,Google search,2026-05-14,2026-11-24
 C01444,VB,Ashley Garcia,Marsh Spirit,Recreational,Center console,16,False,Marina walk-in,2026-05-14,2026-05-15
-C01445,VB,Barbara Brown,Gull Dream,Recreational,Sailboat,33,False,Facebook,2026-05-14,2026-07-02
+C01445,VB,Barbara Brown,Gull Dream,Recreational,Sailboat,33,False,Facebook,2026-05-14,2026-12-18
 C01446,NOR,Susan Hall,Salt Daze,Recreational,Trawler,32,True,Google search,2026-05-15,2026-08-25
 C01447,VB,Steven Clark,Blue Daze,Recreational,Sailboat,23,False,Referral,2026-05-15,
 C01448,VB,Susan Anderson,Sea Dream,Recreational,Bowrider,16,False,Google search,2026-05-15,2026-12-07
@@ -1491,7 +1491,7 @@ C01489,VB,Rachel Anderson,Bay Dream,Recreational,Cruiser,25,False,Referral,2026-
 C01490,VB,Paul Williams,Tide Daze,Recreational,Center console,29,False,Google search,2026-06-03,
 C01491,NOR,Lisa Roberts,Tide Dancer,Recreational,Sailboat,16,False,Google search,2026-06-04,2026-12-11
 C01492,VB,Elizabeth King,Marsh Spirit,Recreational,Center console,30,False,Marina walk-in,2026-06-04,2026-11-06
-C01493,HAM,Nancy Harris,Tide Jewel,Charter,Sportfish,47,False,Google search,2026-06-05,2026-06-11
+C01493,HAM,Nancy Harris,Tide Jewel,Charter,Sportfish,47,False,Google search,2026-06-05,2026-12-17
 C01494,NOR,Sarah Lewis,Knot Runner,Recreational,Cruiser,16,False,Referral,2026-06-05,
 C01495,NOR,Daniel Smith,Sea Dream,Recreational,Pontoon,38,False,Referral,2026-06-05,2026-06-22
 C01496,VB,Elizabeth Davis,Bay Daze,Recreational,Cruiser,32,False,Google search,2026-06-05,2026-10-17
@@ -1519,9 +1519,9 @@ C01517,VB,Jennifer Scott,Marsh Dancer,Charter,Sportfish,40,False,Referral,2026-0
 C01518,NOR,James Lewis,Sea Dancer,Recreational,Center console,27,False,Facebook,2026-06-13,
 C01519,NOR,Matthew Brown,Tide Spirit,Recreational,Sailboat,29,False,Boat show,2026-06-13,2026-12-08
 C01520,NOR,John Walker,Sea Chaser,Recreational,Center console,26,True,Referral,2026-06-14,2026-07-15
-C01521,HAM,Megan Jackson,Bay Time,Recreational,Bowrider,23,True,Repeat slip tenant,2026-06-16,2026-12-10
+C01521,HAM,Megan Jackson,Bay Time,Recreational,Bowrider,23,True,Repeat slip tenant,2026-06-16,2026-12-19
 C01522,HAM,Barbara Jackson,Sea Therapy,Recreational,Center console,21,True,Marina walk-in,2026-06-16,
-C01523,HAM,Thomas Harris,Reel Dancer,Recreational,Sailboat,19,False,Marina walk-in,2026-06-16,2026-08-25
+C01523,HAM,Thomas Harris,Reel Dancer,Recreational,Sailboat,19,False,Marina walk-in,2026-06-16,2026-12-21
 C01524,VB,Mark Wright,Gull Spirit,Recreational,Center console,16,False,Google search,2026-06-16,
 C01525,HAM,Karen Jones,Blue Daze,Recreational,Pontoon,29,False,Google search,2026-06-17,2026-11-16
 C01526,VB,Sarah White,Tide Escape,Recreational,Bowrider,34,False,Marina walk-in,2026-06-17,2026-10-06
@@ -1546,7 +1546,7 @@ C01544,HAM,Elizabeth Anderson,Salt Jewel,Charter,Sportfish,51,False,Boat show,20
 C01545,VB,Lisa Nelson,Reel Spirit,Recreational,Center console,37,False,Google search,2026-07-01,2026-08-29
 C01546,HAM,Michael Wilson,Tide Chaser,Commercial fishing,Sportfish,41,False,Google search,2026-07-02,2026-11-13
 C01547,HAM,Daniel Scott,Marsh Chaser,Commercial fishing,Sportfish,36,False,Marina walk-in,2026-07-02,2026-10-14
-C01548,VB,Patricia Jackson,Harbor Chaser,Recreational,Center console,18,True,Google search,2026-07-02,2026-12-02
+C01548,VB,Patricia Jackson,Harbor Chaser,Recreational,Center console,18,True,Google search,2026-07-02,2026-12-16
 C01549,VB,Richard Jackson,Wave Runner,Recreational,Bowrider,27,False,Marina walk-in,2026-07-03,
 C01550,VB,Thomas Nelson,Marsh Jewel,Recreational,Sailboat,30,False,Marina walk-in,2026-07-03,2026-09-17
 C01551,VB,Jennifer Wright,Sea Time,Recreational,Pontoon,16,False,Google search,2026-07-03,
@@ -1557,7 +1557,7 @@ C01555,VB,Jennifer Turner,Lucky Daze,Recreational,Pontoon,21,False,Referral,2026
 C01556,HAM,Daniel Scott,Gull Spirit,Recreational,Cruiser,28,False,Google search,2026-07-07,
 C01557,VB,Robert White,Second Therapy,Charter,Sportfish,46,False,Referral,2026-07-07,2026-09-11
 C01558,VB,Mark Smith,Salt Time,Recreational,Pontoon,28,False,Referral,2026-07-08,
-C01559,VB,Emily Jackson,Blue Runner,Recreational,Center console,22,False,Marina walk-in,2026-07-08,
+C01559,VB,Emily Jackson,Blue Runner,Recreational,Center console,22,False,Marina walk-in,2026-07-08,2026-12-16
 C01560,VB,Nancy Roberts,Bay Jewel,Recreational,Bowrider,30,True,Repeat slip tenant,2026-07-09,
 C01561,NOR,Robert Harris,Wave Jewel,Recreational,Sailboat,33,False,Google search,2026-07-10,
 C01562,VB,Mary King,Wind Wind,Charter,Sportfish,45,True,Google search,2026-07-10,2026-11-09
@@ -1609,7 +1609,7 @@ C01607,VB,Jessica Young,Second Dream,Charter,Sportfish,54,True,Facebook,2026-08-
 C01608,NOR,Joseph Moore,Sea Dancer,Recreational,Sailboat,25,True,Boat show,2026-08-19,2026-09-08
 C01609,NOR,Karen Brown,Lucky Runner,Recreational,Sailboat,34,False,Marina walk-in,2026-08-19,2026-11-27
 C01610,NOR,Emily Wright,Reel Escape,Recreational,Sailboat,17,True,Facebook,2026-08-20,2026-12-14
-C01611,NOR,Joseph King,Blue Dream,Recreational,Cruiser,37,True,Google search,2026-08-20,2026-11-26
+C01611,NOR,Joseph King,Blue Dream,Recreational,Cruiser,37,True,Google search,2026-08-20,2026-12-18
 C01612,VB,Linda Mitchell,Knot Therapy,Recreational,Center console,26,False,Marina walk-in,2026-08-20,2026-11-17
 C01613,VB,Andrew Anderson,Lucky Spirit,Recreational,Center console,17,False,Marina walk-in,2026-08-21,
 C01614,HAM,Linda Wilson,Bay Dancer,Charter,Sportfish,35,False,Referral,2026-08-22,2026-12-11
@@ -1623,7 +1623,7 @@ C01621,NOR,Linda Taylor,Gull Daze,Commercial fishing,Sportfish,47,True,Repeat sl
 C01622,VB,Barbara White,Bay Wind,Charter,Sportfish,34,False,Referral,2026-08-27,
 C01623,VB,Jennifer Anderson,Bay Jewel,Recreational,Bowrider,33,False,Google search,2026-08-27,
 C01624,VB,John Phillips,Reel Escape,Recreational,Sailboat,16,False,Referral,2026-08-27,
-C01625,NOR,Matthew Thomas,Gull Jewel,Recreational,Sailboat,25,True,Referral,2026-08-28,2026-12-07
+C01625,NOR,Matthew Thomas,Gull Jewel,Recreational,Sailboat,25,True,Referral,2026-08-28,2026-12-17
 C01626,NOR,Linda King,Lucky Therapy,Charter,Sportfish,28,True,Boat show,2026-08-28,2026-08-31
 C01627,VB,Ashley Phillips,Bay Escape,Recreational,Cruiser,16,False,Repeat slip tenant,2026-08-28,2026-09-09
 C01628,VB,Jessica White,Lucky Chaser,Recreational,Pontoon,34,False,Google search,2026-08-28,2026-12-08
@@ -1634,7 +1634,7 @@ C01632,NOR,Andrew Adams,Blue Escape,Commercial fishing,Sportfish,36,True,Google 
 C01633,VB,Anthony Clark,Blue Hunter,Commercial fishing,Sportfish,41,False,Referral,2026-09-04,2026-10-23
 C01634,NOR,Michael Taylor,Harbor Spirit,Recreational,Center console,28,False,Google search,2026-09-05,2026-11-21
 C01635,NOR,Carlos Thomas,Blue Jewel,Recreational,Sailboat,26,True,Facebook,2026-09-05,2026-10-21
-C01636,NOR,Angela Miller,Sea Time,Recreational,Center console,24,True,Boat show,2026-09-07,
+C01636,NOR,Angela Miller,Sea Time,Recreational,Center console,24,True,Boat show,2026-09-07,2026-12-21
 C01637,VB,Emily Martin,Reel Time,Recreational,Cruiser,32,False,Referral,2026-09-07,2026-11-27
 C01638,HAM,Michael Anderson,Tide Daze,Recreational,Pontoon,39,False,Google search,2026-09-08,2026-10-07
 C01639,NOR,John Johnson,Marsh Wind,Charter,Sportfish,41,True,Referral,2026-09-09,2026-09-28
@@ -1697,7 +1697,7 @@ C01695,VB,Susan Harris,Blue Dream,Recreational,Cruiser,26,False,Repeat slip tena
 C01696,HAM,Mark Smith,Salt Escape,Recreational,Center console,35,False,Google search,2026-10-16,
 C01697,VB,Richard Nelson,Bay Time,Recreational,Sailboat,36,False,Referral,2026-10-16,
 C01698,NOR,Elizabeth Wilson,Gull Escape,Recreational,Cruiser,29,True,Marina walk-in,2026-10-17,
-C01699,NOR,Rachel Roberts,Wave Therapy,Recreational,Sailboat,30,False,Referral,2026-10-17,2026-12-07
+C01699,NOR,Rachel Roberts,Wave Therapy,Recreational,Sailboat,30,False,Referral,2026-10-17,2026-12-16
 C01700,VB,Anthony Moore,Reel Spirit,Recreational,Trawler,16,False,Boat show,2026-10-18,
 C01701,VB,Karen White,Tide Spirit,Recreational,Bowrider,20,False,Marina walk-in,2026-10-18,
 C01702,HAM,Thomas Nelson,Tide Spirit,Recreational,Pontoon,23,False,Referral,2026-10-19,
@@ -1736,7 +1736,7 @@ C01734,NOR,Linda Davis,Knot Time,Charter,Sportfish,37,True,Marina walk-in,2026-1
 C01735,VB,Anthony Taylor,Second Dream,Recreational,Center console,26,True,Boat show,2026-11-08,
 C01736,NOR,Mary Wilson,Blue Daze,Recreational,Center console,30,False,Referral,2026-11-09,
 C01737,HAM,Elizabeth Jones,Knot Chaser,Recreational,Trawler,16,False,Marina walk-in,2026-11-10,
-C01738,VB,Karen Mitchell,Gull Jewel,Recreational,Center console,21,False,Google search,2026-11-11,2026-11-24
+C01738,VB,Karen Mitchell,Gull Jewel,Recreational,Center console,21,False,Google search,2026-11-11,2026-12-16
 C01739,VB,Andrew Wilson,Lucky Time,Recreational,Cruiser,30,True,Google search,2026-11-12,
 C01740,VB,Robert Martin,Tide Runner,Recreational,Trawler,34,False,Referral,2026-11-12,
 C01741,VB,James Nelson,Lucky Runner,Recreational,Trawler,26,False,Google search,2026-11-13,
@@ -1747,7 +1747,7 @@ C01745,VB,Angela Turner,Marsh Dancer,Recreational,Cruiser,24,False,Boat show,202
 C01746,HAM,Anthony Hall,Knot Therapy,Recreational,Center console,25,False,Marina walk-in,2026-11-15,
 C01747,NOR,Steven Brown,Lucky Wind,Recreational,Center console,18,False,Marina walk-in,2026-11-15,
 C01748,NOR,Elizabeth Walker,Wind Wind,Commercial fishing,Sportfish,44,True,Referral,2026-11-15,
-C01749,VB,William Turner,Marsh Daze,Commercial fishing,Sportfish,37,True,Facebook,2026-11-15,2026-11-23
+C01749,VB,William Turner,Marsh Daze,Commercial fishing,Sportfish,37,True,Facebook,2026-11-15,2026-12-15
 C01750,NOR,Elizabeth Harris,Reel Spirit,Recreational,Center console,16,False,Referral,2026-11-17,
 C01751,VB,Andrew Young,Marsh Therapy,Recreational,Trawler,17,False,Facebook,2026-11-17,
 C01752,NOR,Daniel Adams,Blue Runner,Recreational,Cruiser,24,False,Marina walk-in,2026-11-20,
@@ -1756,15 +1756,15 @@ C01754,HAM,Rachel Green,Salt Hunter,Recreational,Cruiser,18,False,Facebook,2026-
 C01755,HAM,Karen Garcia,Salt Escape,Charter,Sportfish,34,True,Referral,2026-11-23,
 C01756,VB,Jennifer Young,Marsh Therapy,Recreational,Trawler,23,False,Referral,2026-11-23,
 C01757,NOR,Megan Hall,Second Daze,Recreational,Bowrider,21,True,Boat show,2026-11-24,
-C01758,NOR,John Garcia,Wave Therapy,Recreational,Trawler,24,False,Repeat slip tenant,2026-11-24,
+C01758,NOR,John Garcia,Wave Therapy,Recreational,Trawler,24,False,Repeat slip tenant,2026-11-24,2026-12-19
 C01759,VB,Nancy King,Second Jewel,Commercial fishing,Sportfish,60,False,Google search,2026-11-24,
-C01760,HAM,Rachel Lewis,Reel Time,Recreational,Center console,26,False,Facebook,2026-11-25,2026-12-11
+C01760,HAM,Rachel Lewis,Reel Time,Recreational,Center console,26,False,Facebook,2026-11-25,2026-12-15
 C01761,NOR,Jennifer Davis,Sea Spirit,Recreational,Bowrider,21,True,Marina walk-in,2026-11-25,
 C01762,VB,Jennifer Miller,Marsh Chaser,Recreational,Center console,16,False,Google search,2026-11-25,
 C01763,VB,Linda Jackson,Lucky Hunter,Recreational,Center console,34,True,Facebook,2026-11-27,
 C01764,NOR,Emily Carter,Marsh Escape,Commercial fishing,Sportfish,28,False,Repeat slip tenant,2026-11-28,
 C01765,VB,Nancy Green,Lucky Time,Commercial fishing,Sportfish,33,False,Marina walk-in,2026-11-28,2026-12-02
-C01766,NOR,Emily Nelson,Salt Jewel,Charter,Sportfish,46,False,Google search,2026-12-01,
+C01766,NOR,Emily Nelson,Salt Jewel,Charter,Sportfish,46,False,Google search,2026-12-01,2026-12-16
 C01767,HAM,Patricia Wright,Bay Time,Recreational,Center console,25,False,Marina walk-in,2026-12-03,
 C01768,NOR,David Green,Gull Daze,Recreational,Center console,19,False,Boat show,2026-12-03,
 C01769,VB,Mary Anderson,Salt Daze,Recreational,Pontoon,17,False,Referral,2026-12-03,
@@ -1778,3 +1778,6 @@ C01776,HAM,Mark White,Knot Time,Recreational,Center console,38,False,Google sear
 C01777,HAM,Susan Smith,Marsh Hunter,Recreational,Sailboat,27,False,Google search,2026-12-13,
 C01778,NOR,Emily White,Salt Dream,Recreational,Pontoon,24,False,Facebook,2026-12-13,
 C01779,VB,Susan Scott,Tide Dancer,Recreational,Trawler,31,True,Referral,2026-12-14,
+C01780,NOR,Daniel Nelson,Salt Time,Charter,Sportfish,44,False,Google search,2026-12-15,
+C01781,NOR,Angela Jones,Harbor Hunter,Recreational,Trawler,24,True,Marina walk-in,2026-12-16,
+C01782,HAM,Barbara Brown,Marsh Wind,Charter,Sportfish,37,False,Referral,2026-12-19,
